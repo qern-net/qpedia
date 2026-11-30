@@ -6,6 +6,8 @@ Changelog](https://keepachangelog.com/en/1.1.0/), versioning:
 
 ## [Unreleased]
 
+## [1.4.1] — 2026-11-30
+
 - Reject a replacement with HTTP 409 while its source is being ingested. Retry after the active ingest finishes. An older queued ingest cannot process a newer upload, and a terminal job failure records the source's failed status before the next job can run.
 
 ## [1.4.0] — 2026-11-27
