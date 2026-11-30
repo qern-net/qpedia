@@ -135,6 +135,10 @@ Keep-a-Changelog style; each entry is stamped to the qpedia release that shipped
 the list change. `Added` / `Dropped` / `Changed` are relative to the approved
 set. Newest on top.
 
+### [1.4.1] — 2026-11-30
+
+This ingestion race fix carries forward the model approvals from the Q3 review.
+
 ### [1.4.0] — 2026-11-27
 
 This source-versioning release carries the model approvals from the Q3 review.
